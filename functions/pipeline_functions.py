@@ -6,13 +6,24 @@ import pandas as pd
 import pickle
 import anndata as ad
 import scipy.sparse as sp
-sys.path.append('functions/')
+from pathlib import Path
+
+### 1) Importing BNs
+
+def find_project_root(marker="README.md"):
+    here = Path.cwd().resolve()
+    for p in [here, *here.parents]:
+        if (p / marker).exists():
+            return p
+    raise FileNotFoundError(f"No {marker} found above {here}")
+
+ROOT = find_project_root()
+
+sys.path.append(str(ROOT / "functions"))
 from pipeline_functions import *
 from basic_functions import *
 from GA import *
 from optimised_functions import *
-
-### 1) Importing BNs
 
 def to_boolean_format(regulations_dict):
 
@@ -209,7 +220,7 @@ def pivot_celltypes_longer2(df, celltypes, id_cols=None, keep_side=True, agg="me
 def network_saver(new_edges, filename):
 
     # Loading
-    with open('../CCCInference_CadotApplication/data/ensemble.pkl', 'rb') as f:
+    with open(ROOT/'data/ensemble_0.pkl', 'rb') as f:
         BNlist = pickle.load(f)
 
     # Modifying edges
@@ -218,7 +229,7 @@ def network_saver(new_edges, filename):
     BNlist['igs'] = full_edges
 
     # Saving as something else
-    with open(f'data/{filename}.pkl', 'wb') as f:
+    with open(ROOT/f'data/Networks/{filename}.pkl', 'wb') as f:
         pickle.dump(BNlist, f)
 
 

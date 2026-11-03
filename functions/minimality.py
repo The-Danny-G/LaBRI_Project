@@ -37,21 +37,31 @@ import pickle
 import sys
 import time
 from collections import Counter, defaultdict
+from pathlib import Path
 
-HERE = os.path.dirname(os.path.abspath(__file__))          # cadotapplication/scripts
-MINIM = os.path.dirname(HERE)                              # cadotapplication
-APP = MINIM
-for _p in (APP, HERE):
-    if _p not in sys.path:
-        sys.path.insert(0, _p)
+def find_project_root(marker="README.md"):
+    here = Path.cwd().resolve()
+    for p in [here, *here.parents]:
+        if (p / marker).exists():
+            return p
+    raise FileNotFoundError(f"No {marker} found above {here}")
+
+ROOT = find_project_root()
+
+#HERE = os.path.dirname(os.path.abspath(__file__))          # cadotapplication/scripts
+#MINIM = os.path.dirname(HERE)                              # cadotapplication
+#APP = MINIM
+#for _p in (APP, HERE):
+#    if _p not in sys.path:
+#        sys.path.insert(0, _p)
 
 import cadot_ccc as ccc
 
-DATA = os.path.join(MINIM, "data")
-OUTPUTS = os.path.join(MINIM, "outputs")
-CACHE = os.path.join(DATA, "ensemble.pkl")
-os.makedirs(DATA, exist_ok=True)
-os.makedirs(OUTPUTS, exist_ok=True)
+#DATA = os.path.join(MINIM, "data")
+#OUTPUTS = os.path.join(MINIM, "outputs")
+CACHE = ROOT/"data/ensemble.pkl"
+#os.makedirs(DATA, exist_ok=True)
+#os.makedirs(OUTPUTS, exist_ok=True)
 
 TPS = ["M0", "M3", "M27"]
 
