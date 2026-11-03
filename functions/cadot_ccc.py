@@ -18,6 +18,16 @@ from __future__ import annotations
 import os, json, pickle
 import numpy as np
 import pandas as pd
+from pathlib import Path
+
+def find_project_root(marker="README.md"):
+    here = Path.cwd().resolve()
+    for p in [here, *here.parents]:
+        if (p / marker).exists():
+            return p
+    raise FileNotFoundError(f"No {marker} found above {here}")
+
+ROOT = find_project_root()
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # cadotapplication/ (this file lives in scripts/)
 DATA_DIR = os.path.join(HERE, 'data'); os.makedirs(DATA_DIR, exist_ok=True)
@@ -38,7 +48,7 @@ CELL_COLORS = {'CLL_B': '#7BA6DE', 'Monocytes': '#C9A0DC', 'T_CD4': '#E8A0BF',
                'T_CD8': '#8FD19E', 'NK': '#F2C879', 'Treg': '#C5B0D5', 'Stromal': '#C49C94'}
 
 _DATA_CACHE = os.path.join(DATA_DIR, 'binarized_data.pkl')
-_INF_CACHE = os.path.join(DATA_DIR, 'inference.pkl')
+_INF_CACHE = ROOT/'data/inference.pkl'
 
 
 # ===========================================================================

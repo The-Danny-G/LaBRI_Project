@@ -49,6 +49,7 @@ def parse(n):
 def gene_label(g):
     # the only underscored symbols here are the HLA genes, whose official spelling is hyphenated
     return g.replace("_", "-")
+    #return(g)
 
 
 def freq_color(sign, f):
