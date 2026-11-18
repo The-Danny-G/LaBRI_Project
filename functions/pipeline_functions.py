@@ -300,3 +300,42 @@ def compare_edges(edge_data, bn_edges, keys):
 ### 7) Automation
 
 ### 8) Final Comparisons
+
+def key_edge_getter(model):
+
+    with open(ROOT/f'data/{model}.pkl', 'rb') as f:
+        BNlist = pickle.load(f)
+
+    counts = {}
+    fullcount = len(BNlist['funcs'])
+
+    for i, func in enumerate(BNlist['funcs']):
+
+        str_rules = rules_to_edges(BNlist['funcs'][i], ['CLL_B', 'NK', 'T_CD4', 'T_CD8']).iloc[:,:4].astype(str).agg(" & ".join, axis=1).tolist()
+
+        for j, rule in enumerate(str_rules):
+
+            # See if it exists. If so, add it
+            if rule in counts:
+
+                counts[rule] += 1
+
+            # If not, add it on
+            else:
+
+                counts[rule] = 0
+
+    key_edges = []
+    nonkey_edges = []
+
+    for edge in counts:
+
+        if counts[edge] == fullcount-1:
+
+            key_edges.append(edge)
+
+        else:
+
+            nonkey_edges.append(edge)
+
+    return(key_edges, nonkey_edges)

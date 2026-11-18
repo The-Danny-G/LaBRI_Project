@@ -1,0 +1,1291 @@
+{
+ "nodes": [
+  "L_CLL_B_APOD",
+  "L_CLL_B_CALM1",
+  "L_CLL_B_CALM2",
+  "L_CLL_B_CD24",
+  "L_CLL_B_CD48",
+  "L_CLL_B_CD52",
+  "L_CLL_B_CIRBP",
+  "L_CLL_B_CKLF",
+  "L_CLL_B_COL27A1",
+  "L_CLL_B_FCER2",
+  "L_CLL_B_GNAS",
+  "L_CLL_B_GSTP1",
+  "L_CLL_B_HLA_A",
+  "L_CLL_B_HLA_C",
+  "L_CLL_B_HLA_DMA",
+  "L_CLL_B_HLA_DMB",
+  "L_CLL_B_HLA_DPA1",
+  "L_CLL_B_HLA_DPB1",
+  "L_CLL_B_HLA_DQA1",
+  "L_CLL_B_HLA_DQA2",
+  "L_CLL_B_HLA_DQB1",
+  "L_CLL_B_HLA_DRB1",
+  "L_CLL_B_HLA_DRB5",
+  "L_CLL_B_HLA_E",
+  "L_CLL_B_HMGB1",
+  "L_CLL_B_HSP90AA1",
+  "L_CLL_B_HSPA8",
+  "L_CLL_B_IGHG1",
+  "L_CLL_B_LGALS1",
+  "L_CLL_B_LPL",
+  "L_CLL_B_LTB",
+  "L_CLL_B_LYZ",
+  "L_CLL_B_MIA",
+  "L_CLL_B_MIF",
+  "L_CLL_B_OSM",
+  "L_CLL_B_PF4",
+  "L_CLL_B_PTMA",
+  "L_CLL_B_S100A4",
+  "L_CLL_B_VIM",
+  "L_CLL_B_YBX1",
+  "L_NK_ANXA1",
+  "L_NK_B2M",
+  "L_NK_CALM1",
+  "L_NK_CALM2",
+  "L_NK_CCL23",
+  "L_NK_CCL3",
+  "L_NK_CCL4",
+  "L_NK_CCL5",
+  "L_NK_CD52",
+  "L_NK_CIRBP",
+  "L_NK_FASLG",
+  "L_NK_GZMA",
+  "L_NK_GZMB",
+  "L_NK_HLA_DPA1",
+  "L_NK_HLA_DPB1",
+  "L_NK_HLA_DQB1",
+  "L_NK_HLA_DRA",
+  "L_NK_HLA_DRB1",
+  "L_NK_HLA_E",
+  "L_NK_HMGB1",
+  "L_NK_HSP90AA1",
+  "L_NK_HSPA8",
+  "L_NK_IGFBP7",
+  "L_NK_IL32",
+  "L_NK_LGALS1",
+  "L_NK_LTB",
+  "L_NK_MIF",
+  "L_NK_NCR3LG1",
+  "L_NK_NRXN2",
+  "L_NK_S100A10",
+  "L_NK_S100A4",
+  "L_NK_S100B",
+  "L_NK_SPON2",
+  "L_NK_XCL2",
+  "L_NK_YBX1",
+  "L_T_CD4_ANXA1",
+  "L_T_CD4_CALM1",
+  "L_T_CD4_CALM2",
+  "L_T_CD4_CCL4",
+  "L_T_CD4_CCL5",
+  "L_T_CD4_CD48",
+  "L_T_CD4_CD52",
+  "L_T_CD4_CD99",
+  "L_T_CD4_CIRBP",
+  "L_T_CD4_COL9A3",
+  "L_T_CD4_GZMA",
+  "L_T_CD4_GZMB",
+  "L_T_CD4_HLA_A",
+  "L_T_CD4_HLA_B",
+  "L_T_CD4_HLA_C",
+  "L_T_CD4_HLA_DPA1",
+  "L_T_CD4_HLA_DPB1",
+  "L_T_CD4_HLA_DQA1",
+  "L_T_CD4_HLA_DRA",
+  "L_T_CD4_HLA_E",
+  "L_T_CD4_HMGB1",
+  "L_T_CD4_HSP90AA1",
+  "L_T_CD4_HSPA8",
+  "L_T_CD4_IL15",
+  "L_T_CD4_IL32",
+  "L_T_CD4_LGALS1",
+  "L_T_CD4_LRIG2",
+  "L_T_CD4_LTB",
+  "L_T_CD4_MIF",
+  "L_T_CD4_PMCH",
+  "L_T_CD4_RPS19",
+  "L_T_CD4_S100A10",
+  "L_T_CD4_S100A4",
+  "L_T_CD4_S100A8",
+  "L_T_CD4_S100B",
+  "L_T_CD4_TNF",
+  "L_T_CD4_TPH1",
+  "L_T_CD4_VIM",
+  "L_T_CD4_XCL1",
+  "L_T_CD4_XCL2",
+  "L_T_CD4_YBX1",
+  "L_T_CD8_ADAM10",
+  "L_T_CD8_ANXA1",
+  "L_T_CD8_CALM1",
+  "L_T_CD8_CALM2",
+  "L_T_CD8_CCL4",
+  "L_T_CD8_CCL5",
+  "L_T_CD8_CD24",
+  "L_T_CD8_CD48",
+  "L_T_CD8_CD52",
+  "L_T_CD8_CD70",
+  "L_T_CD8_CD99",
+  "L_T_CD8_CIRBP",
+  "L_T_CD8_CLEC2B",
+  "L_T_CD8_FAM3C",
+  "L_T_CD8_GZMA",
+  "L_T_CD8_GZMB",
+  "L_T_CD8_HLA_DPA1",
+  "L_T_CD8_HLA_DPB1",
+  "L_T_CD8_HLA_DRA",
+  "L_T_CD8_HLA_DRB1",
+  "L_T_CD8_HLA_E",
+  "L_T_CD8_HMGB1",
+  "L_T_CD8_HSP90AA1",
+  "L_T_CD8_HSPA8",
+  "L_T_CD8_IL32",
+  "L_T_CD8_LGALS1",
+  "L_T_CD8_LRIG2",
+  "L_T_CD8_LTB",
+  "L_T_CD8_MIF",
+  "L_T_CD8_S100A10",
+  "L_T_CD8_S100A4",
+  "L_T_CD8_S100B",
+  "L_T_CD8_VIM",
+  "L_T_CD8_XCL2",
+  "L_T_CD8_YBX1",
+  "R_CLL_B_CD27",
+  "R_CLL_B_CD53",
+  "R_CLL_B_CD69",
+  "R_CLL_B_CD79A",
+  "R_CLL_B_FFAR2",
+  "R_CLL_B_HLA_DPA1",
+  "R_CLL_B_HLA_DPB1",
+  "R_CLL_B_ITGA10",
+  "R_CLL_B_KLRF1",
+  "R_CLL_B_KREMEN2",
+  "R_CLL_B_NCL",
+  "R_CLL_B_TNFRSF19",
+  "R_NK_CD2",
+  "R_NK_CD3D",
+  "R_NK_CD3G",
+  "R_NK_CD63",
+  "R_NK_CD74",
+  "R_NK_CD82",
+  "R_NK_CXCR4",
+  "R_NK_EPOR",
+  "R_NK_HCST",
+  "R_NK_HLA_DPB1",
+  "R_NK_IL7R",
+  "R_NK_ITGAX",
+  "R_NK_KIR2DL3",
+  "R_NK_KIR3DL2",
+  "R_NK_KLRB1",
+  "R_NK_KLRD1",
+  "R_NK_NRXN2",
+  "R_NK_P2RX7",
+  "R_NK_PTPRC",
+  "R_NK_TMIGD2",
+  "R_NK_TNFRSF4",
+  "R_NK_TYROBP",
+  "R_T_CD4_ADGRG1",
+  "R_T_CD4_CCR10",
+  "R_T_CD4_CD2",
+  "R_T_CD4_CD3D",
+  "R_T_CD4_CD74",
+  "R_T_CD4_CD79A",
+  "R_T_CD4_COLEC12",
+  "R_T_CD4_FLOT1",
+  "R_T_CD4_HCST",
+  "R_T_CD4_KLRB1",
+  "R_T_CD4_KLRD1",
+  "R_T_CD4_KLRF1",
+  "R_T_CD4_LAMP2",
+  "R_T_CD4_PTCH2",
+  "R_T_CD4_PTPRC",
+  "R_T_CD4_TNFRSF4",
+  "R_T_CD4_TSPAN10",
+  "R_T_CD4_TSPAN17",
+  "R_T_CD8_CD2",
+  "R_T_CD8_CD3D",
+  "R_T_CD8_CD69",
+  "R_T_CD8_CD70",
+  "R_T_CD8_CD74",
+  "R_T_CD8_CD8B",
+  "R_T_CD8_FCGR2B",
+  "R_T_CD8_HCST",
+  "R_T_CD8_HLA_DPA1",
+  "R_T_CD8_HLA_DPB1",
+  "R_T_CD8_IL2RG",
+  "R_T_CD8_KLRB1",
+  "R_T_CD8_KLRC2",
+  "R_T_CD8_KLRD1",
+  "R_T_CD8_PTCH1",
+  "R_T_CD8_PTPRC",
+  "R_T_CD8_TYROBP"
+ ],
+ "rules": {
+  "L_CLL_B_APOD": "0",
+  "L_CLL_B_CALM1": "(!R_CLL_B_HLA_DPA1&R_CLL_B_TNFRSF19)|(R_CLL_B_ITGA10&R_CLL_B_TNFRSF19)",
+  "L_CLL_B_CALM2": "1",
+  "L_CLL_B_CD24": "0",
+  "L_CLL_B_CD48": "0",
+  "L_CLL_B_CD52": "(R_CLL_B_TNFRSF19&R_CLL_B_CD53)|(R_CLL_B_ITGA10&R_CLL_B_TNFRSF19)",
+  "L_CLL_B_CIRBP": "1",
+  "L_CLL_B_CKLF": "0",
+  "L_CLL_B_COL27A1": "1",
+  "L_CLL_B_FCER2": "R_CLL_B_ITGA10",
+  "L_CLL_B_GNAS": "0",
+  "L_CLL_B_GSTP1": "(R_CLL_B_TNFRSF19&R_CLL_B_CD53)|(!R_CLL_B_ITGA10&R_CLL_B_TNFRSF19)",
+  "L_CLL_B_HLA_A": "1",
+  "L_CLL_B_HLA_C": "1",
+  "L_CLL_B_HLA_DMA": "1",
+  "L_CLL_B_HLA_DMB": "1",
+  "L_CLL_B_HLA_DPA1": "1",
+  "L_CLL_B_HLA_DPB1": "1",
+  "L_CLL_B_HLA_DQA1": "1",
+  "L_CLL_B_HLA_DQA2": "1",
+  "L_CLL_B_HLA_DQB1": "1",
+  "L_CLL_B_HLA_DRB1": "1",
+  "L_CLL_B_HLA_DRB5": "1",
+  "L_CLL_B_HLA_E": "1",
+  "L_CLL_B_HMGB1": "1",
+  "L_CLL_B_HSP90AA1": "R_CLL_B_ITGA10",
+  "L_CLL_B_HSPA8": "0",
+  "L_CLL_B_IGHG1": "0",
+  "L_CLL_B_LGALS1": "0",
+  "L_CLL_B_LPL": "0",
+  "L_CLL_B_LTB": "1",
+  "L_CLL_B_LYZ": "0",
+  "L_CLL_B_MIA": "0",
+  "L_CLL_B_MIF": "1",
+  "L_CLL_B_OSM": "0",
+  "L_CLL_B_PF4": "0",
+  "L_CLL_B_PTMA": "R_CLL_B_ITGA10",
+  "L_CLL_B_S100A4": "0",
+  "L_CLL_B_VIM": "1",
+  "L_CLL_B_YBX1": "1",
+  "L_NK_ANXA1": "1",
+  "L_NK_B2M": "R_NK_ITGAX|R_NK_KIR2DL3",
+  "L_NK_CALM1": "1",
+  "L_NK_CALM2": "!R_NK_TYROBP|(!R_NK_CD2&!R_NK_KLRD1)|(!R_NK_CD63&!R_NK_KLRB1)|(!R_NK_CXCR4&R_NK_CD74)|(!R_NK_CD2&R_NK_KIR2DL3&R_NK_CD3G)",
+  "L_NK_CCL23": "0",
+  "L_NK_CCL3": "1",
+  "L_NK_CCL4": "!R_NK_TYROBP|(!R_NK_KLRD1&R_NK_KLRB1)|(R_NK_TNFRSF4&R_NK_KIR2DL3&R_NK_TMIGD2)",
+  "L_NK_CCL5": "1",
+  "L_NK_CD52": "1",
+  "L_NK_CIRBP": "1",
+  "L_NK_FASLG": "0",
+  "L_NK_GZMA": "1",
+  "L_NK_GZMB": "1",
+  "L_NK_HLA_DPA1": "(R_NK_TYROBP&R_NK_ITGAX)|(R_NK_HLA_DPB1&R_NK_TYROBP&R_NK_TNFRSF4&!R_NK_KIR2DL3)",
+  "L_NK_HLA_DPB1": "1",
+  "L_NK_HLA_DQB1": "0",
+  "L_NK_HLA_DRA": "!R_NK_KIR2DL3",
+  "L_NK_HLA_DRB1": "0",
+  "L_NK_HLA_E": "1",
+  "L_NK_HMGB1": "1",
+  "L_NK_HSP90AA1": "0",
+  "L_NK_HSPA8": "!R_NK_TYROBP|(R_NK_KIR2DL3&!R_NK_ITGAX)",
+  "L_NK_IGFBP7": "1",
+  "L_NK_IL32": "R_NK_ITGAX|(!R_NK_CXCR4&!R_NK_KLRB1)|(!R_NK_KLRB1&R_NK_TMIGD2)|(R_NK_TYROBP&!R_NK_KLRB1)|(R_NK_TYROBP&R_NK_KIR2DL3&!R_NK_EPOR)",
+  "L_NK_LGALS1": "R_NK_CD3D|!R_NK_CD3G|R_NK_ITGAX|R_NK_KIR2DL3",
+  "L_NK_LTB": "0",
+  "L_NK_MIF": "1",
+  "L_NK_NCR3LG1": "0",
+  "L_NK_NRXN2": "!R_NK_ITGAX",
+  "L_NK_S100A10": "0",
+  "L_NK_S100A4": "!R_NK_TYROBP|(!R_NK_CD2&!R_NK_KLRB1)|(R_NK_KIR3DL2&R_NK_KIR2DL3)",
+  "L_NK_S100B": "0",
+  "L_NK_SPON2": "0",
+  "L_NK_XCL2": "0",
+  "L_NK_YBX1": "1",
+  "L_T_CD4_ANXA1": "1",
+  "L_T_CD4_CALM1": "1",
+  "L_T_CD4_CALM2": "1",
+  "L_T_CD4_CCL4": "0",
+  "L_T_CD4_CCL5": "!R_T_CD4_KLRD1",
+  "L_T_CD4_CD48": "1",
+  "L_T_CD4_CD52": "!R_T_CD4_KLRD1",
+  "L_T_CD4_CD99": "1",
+  "L_T_CD4_CIRBP": "1",
+  "L_T_CD4_COL9A3": "0",
+  "L_T_CD4_GZMA": "0",
+  "L_T_CD4_GZMB": "0",
+  "L_T_CD4_HLA_A": "1",
+  "L_T_CD4_HLA_B": "!R_T_CD4_KLRD1",
+  "L_T_CD4_HLA_C": "!R_T_CD4_KLRD1",
+  "L_T_CD4_HLA_DPA1": "R_T_CD4_KLRB1|!R_T_CD4_KLRF1|R_T_CD4_TSPAN10|(R_T_CD4_CD2&R_T_CD4_KLRD1)",
+  "L_T_CD4_HLA_DPB1": "1",
+  "L_T_CD4_HLA_DQA1": "0",
+  "L_T_CD4_HLA_DRA": "R_T_CD4_KLRD1",
+  "L_T_CD4_HLA_E": "1",
+  "L_T_CD4_HMGB1": "1",
+  "L_T_CD4_HSP90AA1": "R_T_CD4_KLRD1",
+  "L_T_CD4_HSPA8": "1",
+  "L_T_CD4_IL15": "0",
+  "L_T_CD4_IL32": "1",
+  "L_T_CD4_LGALS1": "0",
+  "L_T_CD4_LRIG2": "0",
+  "L_T_CD4_LTB": "1",
+  "L_T_CD4_MIF": "1",
+  "L_T_CD4_PMCH": "0",
+  "L_T_CD4_RPS19": "R_T_CD4_KLRD1",
+  "L_T_CD4_S100A10": "1",
+  "L_T_CD4_S100A4": "1",
+  "L_T_CD4_S100A8": "R_T_CD4_KLRD1",
+  "L_T_CD4_S100B": "0",
+  "L_T_CD4_TNF": "1",
+  "L_T_CD4_TPH1": "0",
+  "L_T_CD4_VIM": "1",
+  "L_T_CD4_XCL1": "0",
+  "L_T_CD4_XCL2": "0",
+  "L_T_CD4_YBX1": "1",
+  "L_T_CD8_ADAM10": "0",
+  "L_T_CD8_ANXA1": "1",
+  "L_T_CD8_CALM1": "1",
+  "L_T_CD8_CALM2": "1",
+  "L_T_CD8_CCL4": "!R_T_CD8_IL2RG",
+  "L_T_CD8_CCL5": "R_T_CD8_IL2RG",
+  "L_T_CD8_CD24": "0",
+  "L_T_CD8_CD48": "!R_T_CD8_KLRB1|!R_T_CD8_KLRC2|!R_T_CD8_PTCH1",
+  "L_T_CD8_CD52": "!R_T_CD8_CD8B|R_T_CD8_IL2RG",
+  "L_T_CD8_CD70": "0",
+  "L_T_CD8_CD99": "1",
+  "L_T_CD8_CIRBP": "1",
+  "L_T_CD8_CLEC2B": "!R_T_CD8_HLA_DPA1|(R_T_CD8_TYROBP&R_T_CD8_IL2RG)",
+  "L_T_CD8_FAM3C": "!R_T_CD8_CD2",
+  "L_T_CD8_GZMA": "1",
+  "L_T_CD8_GZMB": "0",
+  "L_T_CD8_HLA_DPA1": "1",
+  "L_T_CD8_HLA_DPB1": "1",
+  "L_T_CD8_HLA_DRA": "1",
+  "L_T_CD8_HLA_DRB1": "1",
+  "L_T_CD8_HLA_E": "1",
+  "L_T_CD8_HMGB1": "1",
+  "L_T_CD8_HSP90AA1": "1",
+  "L_T_CD8_HSPA8": "!R_T_CD8_CD74|!R_T_CD8_CD8B|!R_T_CD8_HCST|!R_T_CD8_HLA_DPB1|R_T_CD8_IL2RG",
+  "L_T_CD8_IL32": "1",
+  "L_T_CD8_LGALS1": "!R_T_CD8_KLRC2",
+  "L_T_CD8_LRIG2": "0",
+  "L_T_CD8_LTB": "0",
+  "L_T_CD8_MIF": "R_T_CD8_CD69|R_T_CD8_IL2RG|R_T_CD8_KLRC2",
+  "L_T_CD8_S100A10": "1",
+  "L_T_CD8_S100A4": "1",
+  "L_T_CD8_S100B": "0",
+  "L_T_CD8_VIM": "0",
+  "L_T_CD8_XCL2": "0",
+  "L_T_CD8_YBX1": "1",
+  "R_CLL_B_CD27": "0",
+  "R_CLL_B_CD53": "0",
+  "R_CLL_B_CD69": "L_T_CD4_S100A8",
+  "R_CLL_B_CD79A": "1",
+  "R_CLL_B_FFAR2": "1",
+  "R_CLL_B_HLA_DPA1": "1",
+  "R_CLL_B_HLA_DPB1": "1",
+  "R_CLL_B_ITGA10": "L_CLL_B_COL27A1",
+  "R_CLL_B_KLRF1": "0",
+  "R_CLL_B_KREMEN2": "0",
+  "R_CLL_B_NCL": "0",
+  "R_CLL_B_TNFRSF19": "1",
+  "R_NK_CD2": "0",
+  "R_NK_CD3D": "0",
+  "R_NK_CD3G": "1",
+  "R_NK_CD63": "1",
+  "R_NK_CD74": "1",
+  "R_NK_CD82": "1",
+  "R_NK_CXCR4": "1",
+  "R_NK_EPOR": "0",
+  "R_NK_HCST": "1",
+  "R_NK_HLA_DPB1": "1",
+  "R_NK_IL7R": "1",
+  "R_NK_ITGAX": "0",
+  "R_NK_KIR2DL3": "L_T_CD8_FAM3C",
+  "R_NK_KIR3DL2": "1",
+  "R_NK_KLRB1": "1",
+  "R_NK_KLRD1": "1",
+  "R_NK_NRXN2": "1",
+  "R_NK_P2RX7": "1",
+  "R_NK_PTPRC": "1",
+  "R_NK_TMIGD2": "1",
+  "R_NK_TNFRSF4": "1",
+  "R_NK_TYROBP": "1",
+  "R_T_CD4_ADGRG1": "1",
+  "R_T_CD4_CCR10": "0",
+  "R_T_CD4_CD2": "L_T_CD8_CD48",
+  "R_T_CD4_CD3D": "1",
+  "R_T_CD4_CD74": "1",
+  "R_T_CD4_CD79A": "1",
+  "R_T_CD4_COLEC12": "0",
+  "R_T_CD4_FLOT1": "0",
+  "R_T_CD4_HCST": "1",
+  "R_T_CD4_KLRB1": "0",
+  "R_T_CD4_KLRD1": "L_NK_B2M",
+  "R_T_CD4_KLRF1": "1",
+  "R_T_CD4_LAMP2": "1",
+  "R_T_CD4_PTCH2": "1",
+  "R_T_CD4_PTPRC": "1",
+  "R_T_CD4_TNFRSF4": "0",
+  "R_T_CD4_TSPAN10": "0",
+  "R_T_CD4_TSPAN17": "0",
+  "R_T_CD8_CD2": "L_T_CD8_CD48",
+  "R_T_CD8_CD3D": "1",
+  "R_T_CD8_CD69": "L_T_CD4_S100A8",
+  "R_T_CD8_CD70": "0",
+  "R_T_CD8_CD74": "1",
+  "R_T_CD8_CD8B": "1",
+  "R_T_CD8_FCGR2B": "1",
+  "R_T_CD8_HCST": "1",
+  "R_T_CD8_HLA_DPA1": "1",
+  "R_T_CD8_HLA_DPB1": "1",
+  "R_T_CD8_IL2RG": "L_T_CD4_IL15",
+  "R_T_CD8_KLRB1": "1",
+  "R_T_CD8_KLRC2": "L_NK_B2M",
+  "R_T_CD8_KLRD1": "0",
+  "R_T_CD8_PTCH1": "1",
+  "R_T_CD8_PTPRC": "1",
+  "R_T_CD8_TYROBP": "1"
+ },
+ "edges": [
+  [
+   "R_NK_CD2",
+   "L_NK_CALM2",
+   -1
+  ],
+  [
+   "R_NK_CD2",
+   "L_NK_S100A4",
+   -1
+  ],
+  [
+   "R_T_CD4_CD2",
+   "L_T_CD4_HLA_DPA1",
+   1
+  ],
+  [
+   "R_T_CD8_CD2",
+   "L_T_CD8_FAM3C",
+   -1
+  ],
+  [
+   "L_CLL_B_COL27A1",
+   "R_CLL_B_ITGA10",
+   1
+  ],
+  [
+   "R_CLL_B_ITGA10",
+   "L_CLL_B_FCER2",
+   1
+  ],
+  [
+   "R_CLL_B_ITGA10",
+   "L_CLL_B_CALM1",
+   1
+  ],
+  [
+   "R_CLL_B_ITGA10",
+   "L_CLL_B_CD52",
+   1
+  ],
+  [
+   "R_CLL_B_ITGA10",
+   "L_CLL_B_GSTP1",
+   -1
+  ],
+  [
+   "R_CLL_B_ITGA10",
+   "L_CLL_B_HSP90AA1",
+   1
+  ],
+  [
+   "R_CLL_B_ITGA10",
+   "L_CLL_B_PTMA",
+   1
+  ],
+  [
+   "R_NK_ITGAX",
+   "L_NK_B2M",
+   1
+  ],
+  [
+   "R_NK_ITGAX",
+   "L_NK_LGALS1",
+   1
+  ],
+  [
+   "R_NK_ITGAX",
+   "L_NK_HLA_DPA1",
+   1
+  ],
+  [
+   "R_NK_ITGAX",
+   "L_NK_HSPA8",
+   -1
+  ],
+  [
+   "R_NK_ITGAX",
+   "L_NK_IL32",
+   1
+  ],
+  [
+   "R_NK_ITGAX",
+   "L_NK_NRXN2",
+   -1
+  ],
+  [
+   "R_NK_CXCR4",
+   "L_NK_CALM2",
+   -1
+  ],
+  [
+   "R_NK_CXCR4",
+   "L_NK_IL32",
+   -1
+  ],
+  [
+   "R_T_CD8_CD69",
+   "L_T_CD8_MIF",
+   1
+  ],
+  [
+   "R_NK_CD74",
+   "L_NK_CALM2",
+   1
+  ],
+  [
+   "R_T_CD8_CD74",
+   "L_T_CD8_HSPA8",
+   -1
+  ],
+  [
+   "L_NK_B2M",
+   "R_T_CD4_KLRD1",
+   1
+  ],
+  [
+   "L_NK_B2M",
+   "R_T_CD8_KLRC2",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_B2M",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_LGALS1",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_CALM2",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_CCL4",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_HLA_DPA1",
+   -1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_HLA_DRA",
+   -1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_HSPA8",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_IL32",
+   1
+  ],
+  [
+   "R_NK_KIR2DL3",
+   "L_NK_S100A4",
+   1
+  ],
+  [
+   "R_NK_KLRD1",
+   "L_NK_CALM2",
+   -1
+  ],
+  [
+   "R_NK_KLRD1",
+   "L_NK_CCL4",
+   -1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_S100A8",
+   1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_CCL5",
+   -1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_CD52",
+   -1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_HLA_B",
+   -1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_HLA_C",
+   -1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_HLA_DPA1",
+   1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_HLA_DRA",
+   1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_HSP90AA1",
+   1
+  ],
+  [
+   "R_T_CD4_KLRD1",
+   "L_T_CD4_RPS19",
+   1
+  ],
+  [
+   "R_T_CD8_KLRC2",
+   "L_T_CD8_CD48",
+   -1
+  ],
+  [
+   "R_T_CD8_KLRC2",
+   "L_T_CD8_LGALS1",
+   -1
+  ],
+  [
+   "R_T_CD8_KLRC2",
+   "L_T_CD8_MIF",
+   1
+  ],
+  [
+   "L_T_CD4_IL15",
+   "R_T_CD8_IL2RG",
+   1
+  ],
+  [
+   "R_T_CD8_IL2RG",
+   "L_T_CD8_CLEC2B",
+   1
+  ],
+  [
+   "R_T_CD8_IL2RG",
+   "L_T_CD8_MIF",
+   1
+  ],
+  [
+   "R_T_CD8_IL2RG",
+   "L_T_CD8_CCL4",
+   -1
+  ],
+  [
+   "R_T_CD8_IL2RG",
+   "L_T_CD8_CCL5",
+   1
+  ],
+  [
+   "R_T_CD8_IL2RG",
+   "L_T_CD8_CD52",
+   1
+  ],
+  [
+   "R_T_CD8_IL2RG",
+   "L_T_CD8_HSPA8",
+   1
+  ],
+  [
+   "L_T_CD4_S100A8",
+   "R_CLL_B_CD69",
+   1
+  ],
+  [
+   "L_T_CD4_S100A8",
+   "R_T_CD8_CD69",
+   1
+  ],
+  [
+   "L_T_CD8_CD48",
+   "R_T_CD4_CD2",
+   1
+  ],
+  [
+   "L_T_CD8_CD48",
+   "R_T_CD8_CD2",
+   1
+  ],
+  [
+   "R_T_CD4_KLRF1",
+   "L_T_CD4_HLA_DPA1",
+   -1
+  ],
+  [
+   "L_T_CD8_FAM3C",
+   "R_NK_KIR2DL3",
+   1
+  ],
+  [
+   "R_CLL_B_CD53",
+   "L_CLL_B_CD52",
+   1
+  ],
+  [
+   "R_CLL_B_CD53",
+   "L_CLL_B_GSTP1",
+   1
+  ],
+  [
+   "R_CLL_B_HLA_DPA1",
+   "L_CLL_B_CALM1",
+   -1
+  ],
+  [
+   "R_CLL_B_TNFRSF19",
+   "L_CLL_B_CALM1",
+   1
+  ],
+  [
+   "R_CLL_B_TNFRSF19",
+   "L_CLL_B_CD52",
+   1
+  ],
+  [
+   "R_CLL_B_TNFRSF19",
+   "L_CLL_B_GSTP1",
+   1
+  ],
+  [
+   "R_NK_CD3D",
+   "L_NK_LGALS1",
+   1
+  ],
+  [
+   "R_NK_CD3G",
+   "L_NK_LGALS1",
+   -1
+  ],
+  [
+   "R_NK_CD3G",
+   "L_NK_CALM2",
+   1
+  ],
+  [
+   "R_NK_CD63",
+   "L_NK_CALM2",
+   -1
+  ],
+  [
+   "R_NK_EPOR",
+   "L_NK_IL32",
+   -1
+  ],
+  [
+   "R_NK_HLA_DPB1",
+   "L_NK_HLA_DPA1",
+   1
+  ],
+  [
+   "R_NK_KIR3DL2",
+   "L_NK_S100A4",
+   1
+  ],
+  [
+   "R_NK_KLRB1",
+   "L_NK_CALM2",
+   -1
+  ],
+  [
+   "R_NK_KLRB1",
+   "L_NK_CCL4",
+   1
+  ],
+  [
+   "R_NK_KLRB1",
+   "L_NK_IL32",
+   -1
+  ],
+  [
+   "R_NK_KLRB1",
+   "L_NK_S100A4",
+   -1
+  ],
+  [
+   "R_NK_TMIGD2",
+   "L_NK_CCL4",
+   1
+  ],
+  [
+   "R_NK_TMIGD2",
+   "L_NK_IL32",
+   1
+  ],
+  [
+   "R_NK_TNFRSF4",
+   "L_NK_CCL4",
+   1
+  ],
+  [
+   "R_NK_TNFRSF4",
+   "L_NK_HLA_DPA1",
+   1
+  ],
+  [
+   "R_NK_TYROBP",
+   "L_NK_CALM2",
+   -1
+  ],
+  [
+   "R_NK_TYROBP",
+   "L_NK_CCL4",
+   -1
+  ],
+  [
+   "R_NK_TYROBP",
+   "L_NK_HLA_DPA1",
+   1
+  ],
+  [
+   "R_NK_TYROBP",
+   "L_NK_HSPA8",
+   -1
+  ],
+  [
+   "R_NK_TYROBP",
+   "L_NK_IL32",
+   1
+  ],
+  [
+   "R_NK_TYROBP",
+   "L_NK_S100A4",
+   -1
+  ],
+  [
+   "R_T_CD4_KLRB1",
+   "L_T_CD4_HLA_DPA1",
+   1
+  ],
+  [
+   "R_T_CD4_TSPAN10",
+   "L_T_CD4_HLA_DPA1",
+   1
+  ],
+  [
+   "R_T_CD8_CD8B",
+   "L_T_CD8_CD52",
+   -1
+  ],
+  [
+   "R_T_CD8_CD8B",
+   "L_T_CD8_HSPA8",
+   -1
+  ],
+  [
+   "R_T_CD8_HCST",
+   "L_T_CD8_HSPA8",
+   -1
+  ],
+  [
+   "R_T_CD8_HLA_DPA1",
+   "L_T_CD8_CLEC2B",
+   -1
+  ],
+  [
+   "R_T_CD8_HLA_DPB1",
+   "L_T_CD8_HSPA8",
+   -1
+  ],
+  [
+   "R_T_CD8_KLRB1",
+   "L_T_CD8_CD48",
+   -1
+  ],
+  [
+   "R_T_CD8_PTCH1",
+   "L_T_CD8_CD48",
+   -1
+  ],
+  [
+   "R_T_CD8_TYROBP",
+   "L_T_CD8_CLEC2B",
+   1
+  ]
+ ],
+ "l2r_candidates": [
+  [
+   "L_CLL_B_CD48",
+   "R_T_CD4_CD2"
+  ],
+  [
+   "L_CLL_B_CD48",
+   "R_T_CD8_CD2"
+  ],
+  [
+   "L_CLL_B_CD48",
+   "R_NK_CD2"
+  ],
+  [
+   "L_CLL_B_COL27A1",
+   "R_CLL_B_ITGA10"
+  ],
+  [
+   "L_CLL_B_FCER2",
+   "R_NK_ITGAX"
+  ],
+  [
+   "L_CLL_B_HMGB1",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_CLL_B_HMGB1",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_CLL_B_HMGB1",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_CLL_B_HMGB1",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_CLL_B_LGALS1",
+   "R_CLL_B_CD69"
+  ],
+  [
+   "L_CLL_B_LGALS1",
+   "R_T_CD4_PTPRC"
+  ],
+  [
+   "L_CLL_B_LGALS1",
+   "R_T_CD8_CD69"
+  ],
+  [
+   "L_CLL_B_LGALS1",
+   "R_T_CD8_PTPRC"
+  ],
+  [
+   "L_CLL_B_LGALS1",
+   "R_NK_PTPRC"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_T_CD4_CD74"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_T_CD8_CD74"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_NK_CD74"
+  ],
+  [
+   "L_CLL_B_MIF",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_T_CD4_CD48",
+   "R_T_CD4_CD2"
+  ],
+  [
+   "L_T_CD4_CD48",
+   "R_T_CD8_CD2"
+  ],
+  [
+   "L_T_CD4_CD48",
+   "R_NK_CD2"
+  ],
+  [
+   "L_T_CD4_HMGB1",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_T_CD4_HMGB1",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_T_CD4_HMGB1",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_T_CD4_HMGB1",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_T_CD4_IL15",
+   "R_T_CD8_IL2RG"
+  ],
+  [
+   "L_T_CD4_LGALS1",
+   "R_CLL_B_CD69"
+  ],
+  [
+   "L_T_CD4_LGALS1",
+   "R_T_CD4_PTPRC"
+  ],
+  [
+   "L_T_CD4_LGALS1",
+   "R_T_CD8_CD69"
+  ],
+  [
+   "L_T_CD4_LGALS1",
+   "R_T_CD8_PTPRC"
+  ],
+  [
+   "L_T_CD4_LGALS1",
+   "R_NK_PTPRC"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_T_CD4_CD74"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_T_CD8_CD74"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_NK_CD74"
+  ],
+  [
+   "L_T_CD4_MIF",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_T_CD4_S100A8",
+   "R_CLL_B_CD69"
+  ],
+  [
+   "L_T_CD4_S100A8",
+   "R_T_CD8_CD69"
+  ],
+  [
+   "L_T_CD4_TNF",
+   "R_CLL_B_FFAR2"
+  ],
+  [
+   "L_T_CD8_CD48",
+   "R_T_CD4_CD2"
+  ],
+  [
+   "L_T_CD8_CD48",
+   "R_T_CD8_CD2"
+  ],
+  [
+   "L_T_CD8_CD48",
+   "R_NK_CD2"
+  ],
+  [
+   "L_T_CD8_CLEC2B",
+   "R_CLL_B_KLRF1"
+  ],
+  [
+   "L_T_CD8_CLEC2B",
+   "R_T_CD4_KLRF1"
+  ],
+  [
+   "L_T_CD8_CLEC2B",
+   "R_NK_KLRF1"
+  ],
+  [
+   "L_T_CD8_FAM3C",
+   "R_CLL_B_FFAR2"
+  ],
+  [
+   "L_T_CD8_FAM3C",
+   "R_NK_KIR2DL3"
+  ],
+  [
+   "L_T_CD8_HMGB1",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_T_CD8_HMGB1",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_T_CD8_HMGB1",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_T_CD8_HMGB1",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_T_CD8_LGALS1",
+   "R_CLL_B_CD69"
+  ],
+  [
+   "L_T_CD8_LGALS1",
+   "R_T_CD4_PTPRC"
+  ],
+  [
+   "L_T_CD8_LGALS1",
+   "R_T_CD8_CD69"
+  ],
+  [
+   "L_T_CD8_LGALS1",
+   "R_T_CD8_PTPRC"
+  ],
+  [
+   "L_T_CD8_LGALS1",
+   "R_NK_PTPRC"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_T_CD4_CD74"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_T_CD8_CD74"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_NK_CD74"
+  ],
+  [
+   "L_T_CD8_MIF",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_NK_B2M",
+   "R_T_CD4_KLRD1"
+  ],
+  [
+   "L_NK_B2M",
+   "R_T_CD8_KLRC2"
+  ],
+  [
+   "L_NK_B2M",
+   "R_T_CD8_KLRD1"
+  ],
+  [
+   "L_NK_B2M",
+   "R_NK_KIR2DL3"
+  ],
+  [
+   "L_NK_B2M",
+   "R_NK_KLRD1"
+  ],
+  [
+   "L_NK_HMGB1",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_NK_HMGB1",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_NK_HMGB1",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_NK_HMGB1",
+   "R_NK_CXCR4"
+  ],
+  [
+   "L_NK_LGALS1",
+   "R_CLL_B_CD69"
+  ],
+  [
+   "L_NK_LGALS1",
+   "R_T_CD4_PTPRC"
+  ],
+  [
+   "L_NK_LGALS1",
+   "R_T_CD8_CD69"
+  ],
+  [
+   "L_NK_LGALS1",
+   "R_T_CD8_PTPRC"
+  ],
+  [
+   "L_NK_LGALS1",
+   "R_NK_PTPRC"
+  ],
+  [
+   "L_NK_MIF",
+   "R_CLL_B_CXCR4"
+  ],
+  [
+   "L_NK_MIF",
+   "R_T_CD4_CD74"
+  ],
+  [
+   "L_NK_MIF",
+   "R_T_CD4_CXCR4"
+  ],
+  [
+   "L_NK_MIF",
+   "R_T_CD8_CD74"
+  ],
+  [
+   "L_NK_MIF",
+   "R_T_CD8_CXCR4"
+  ],
+  [
+   "L_NK_MIF",
+   "R_NK_CD74"
+  ],
+  [
+   "L_NK_MIF",
+   "R_NK_CXCR4"
+  ]
+ ]
+}
