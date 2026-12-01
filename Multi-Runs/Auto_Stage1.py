@@ -59,11 +59,7 @@ def method0(INDEX):
     RECEPTORS = [x for x in NODES if x.startswith('R')]
     LIGANDS = [x for x in NODES if x.startswith('L')]
 
-    # Opening file
-    with open(ROOT/'data/configurations.json', 'r') as f:
-        time_point_data = json.load(f)
-
-    init_state = time_point_data['M0']
+    init_state = BNlist['configurations'][INDEX]['M0'] 
 
     # Defining initial state from conf
     INITIAL_LIGANDS = {x: y for x, y in init_state.items() if x in LIGANDS}
@@ -162,11 +158,7 @@ def method1(INDEX):
     RECEPTORS = [x for x in NODES if x.startswith('R')]
     LIGANDS = [x for x in NODES if x.startswith('L')]
 
-    # Opening file
-    with open(ROOT/'data/configurations.json', 'r') as f:
-        time_point_data = json.load(f)
-
-    init_state = time_point_data['M0']
+    init_state = BNlist['configurations'][INDEX]['M0'] 
 
     # Defining initial state from conf
     INITIAL_LIGANDS = {x: y for x, y in init_state.items() if x in LIGANDS}

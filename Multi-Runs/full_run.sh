@@ -10,15 +10,15 @@ PY_MY_ENV=/home/rx19808/anaconda3/envs/my_env/bin/python
 
 # Iterations
 START=4
-END=104
+END=804
 JUMP=4
 
 STAGE1MET=1
 STAGE2MET=4
 
-MODEL="ensemble_edited"
+MODEL="ensemble_3"
 
-DONINIT=1
+DONINIT=0
 
 "$PY_COLOMOTO" Init.py -run $DONINIT -sg1 $STAGE1MET -sg2 $STAGE2MET -mod $MODEL
 echo "Dataframes Initialised"

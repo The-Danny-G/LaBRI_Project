@@ -65,12 +65,9 @@ print(f'{len(explainable)} of {len(bo.domain)} nodes explainable; influence grap
 print('not explainable:', sorted(set(bo.domain) - S))
 pd.Series(rules, name='rule').loc[explainable].to_frame()
 
-json.dump(dict(nodes=explainable, rules=rules, edges=solution, l2r_candidates=[(u, v) for u, v, _ in l2r]),
-          open(ROOT/'data/explainable.json', 'w'), indent=1)
-
 TPS = ['M0', 'M3', 'M27']
 CELL_TYPES = ['CLL_B', 'Monocytes', 'T_CD4', 'T_CD8', 'NK']
-ex = json.load(open(ROOT/'data/explainable.json'))
+ex = dict(nodes=explainable, rules=rules, edges=solution, l2r_candidates=[(u, v) for u, v, _ in l2r])
 cts = [ct for ct in CELL_TYPES if any(n[2:].startswith(ct + '_') for n in ex['nodes'])]                 # the modelled cell types
 obs = {tp: {n.replace('-', '_'): v for n, v in d.items() if any(n[2:].startswith(ct + '_') for ct in cts)}
        for tp, d in json.load(open(ROOT/'data/observations.json')).items()}
